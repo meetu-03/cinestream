@@ -2,7 +2,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8002',
+  baseURL: 'https://cinestream-api-pijj.onrender.com',
   timeout: 10000
 })
 
